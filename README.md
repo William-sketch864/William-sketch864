@@ -8,17 +8,17 @@ I look after Windows Server and Active Directory, VMware, Veeam backups, FortiGa
 
 #### What I work with
 
-- **Systems** — Windows Server, Active Directory, Group Policy, DNS, DHCP, SCCM, WSUS, VMware vSphere/ESXi
-- **Backup and recovery** — Veeam Backup & Replication, SQL Server backup and restore
-- **Network** — Cisco switching, FortiGate firewalls, VLANs, VPN, RADIUS, NAT, Aruba wireless
-- **Service and endpoint management** — ManageEngine ServiceDesk Plus, Endpoint Central, MDM, Kaspersky Security Center
-- **Monitoring** — PRTG, ManageEngine OpManager
-- **Microsoft 365** — accounts and licensing, Teams, mailboxes, joiners and leavers
+- **Systems** - Windows Server, Active Directory, Group Policy, DNS, DHCP, SCCM, WSUS, VMware vSphere/ESXi
+- **Backup and recovery** - Veeam Backup & Replication, SQL Server backup and restore
+- **Network** - Cisco switching, FortiGate firewalls, VLANs, VPN, RADIUS, NAT, Aruba wireless
+- **Service and endpoint management** - ManageEngine ServiceDesk Plus, Endpoint Central, MDM, Kaspersky Security Center
+- **Monitoring** - PRTG, ManageEngine OpManager
+- **Microsoft 365** - accounts and licensing, Teams, mailboxes, joiners and leavers
 
 #### What is here
 
-- **[sysadmin-runbooks](https://github.com/William-sketch864/sysadmin-runbooks)** — the procedures I actually run: AD joiner/mover/leaver, backup verification, firewall configuration backups, network change checks
-- **[powershell-ad-reports](https://github.com/William-sketch864/powershell-ad-reports)** — small scripts for the Windows Server and Active Directory checks I run most often
+- **[sysadmin-runbooks](https://github.com/William-sketch864/sysadmin-runbooks)** - the procedures I actually run: AD joiner/mover/leaver, backup verification, firewall configuration backups, network change checks
+- **[powershell-ad-reports](https://github.com/William-sketch864/powershell-ad-reports)** - small scripts for the Windows Server and Active Directory checks I run most often
 
 #### Elsewhere
 
