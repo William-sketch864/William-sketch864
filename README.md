@@ -6,6 +6,8 @@ Six years in IT, five of them as a systems administrator in multi-site environme
 
 I look after Windows Server and Active Directory, VMware, Veeam backups, FortiGate firewalls and Cisco switching, plus the monitoring that tells me when any of it stops working.
 
+I lead a team of five: one system administrator and four help desk engineers, covering workload, escalation and mentoring.
+
 #### What I work with
 
 - **Systems** - Windows Server, Active Directory, Group Policy, DNS, DHCP, SCCM, WSUS, VMware vSphere/ESXi
